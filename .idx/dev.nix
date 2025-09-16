@@ -23,8 +23,15 @@
       };
       # Runs when a workspace is (re)started
       onStart = {
-        run-server = "PORT=3000 mvn spring-boot:run";
+        web-preview = "mvn spring-boot:run";
       };
     };
+    previews = [
+      {
+        port = 8080;
+        id = "web";
+        label = "Web";
+      }
+    ];
   };
 }
